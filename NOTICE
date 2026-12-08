@@ -1,0 +1,38 @@
+THIRD-PARTY NOTICES
+Hades — SEK OpenCODE
+
+1. META LLAMA 3.2
+
+Llama 3.2 is licensed under the Llama 3.2 Community License,
+Copyright © Meta Platforms, Inc. All Rights Reserved.
+
+Hades uses Meta Llama 3.2 as its underlying model.
+
+The Llama 3.2 model and its associated materials are not owned
+by SEK OpenCODE.
+
+The use and distribution of these materials are subject to
+the Llama 3.2 Community License Agreement and the applicable
+Acceptable Use Policy.
+
+License:
+https://www.llama.com/llama3_2/license/
+
+Acceptable Use Policy:
+https://www.llama.com/llama3_2/use-policy/
+
+2. OLLAMA
+
+Hades uses Ollama as its model runtime.
+
+Ollama is a separate third-party project and remains subject
+to its own license and terms.
+
+Website:
+https://ollama.com/
+
+3. HADES
+
+Hades is a project developed and configured by SEK OpenCODE.
+
+Hades is not an official Meta or Ollama product.
