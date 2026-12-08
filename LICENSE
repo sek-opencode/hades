@@ -1,66 +1,52 @@
-
 HADES COMMUNITY LICENSE
 Version 1.0 — December 2026
 
-Copyright (c) 2026 [LEGAL COPYRIGHT HOLDER]
-All Rights Reserved.
+Copyright (c) 2026 [COPYRIGHT HOLDER]
 
 1. DEFINITIONS
 
-"Hades" refers to the original configuration, Modelfiles, system
-instructions, documentation, scripts and other original materials
+"Hades" refers to the original configuration files, Modelfiles,
+documentation, scripts, interface elements and other materials
 developed and distributed by SEK OpenCODE under the Hades project.
 
-"Licensor" refers to the copyright holder identified above.
-
-"Materials" refers exclusively to the original materials covered
-by this License.
+"Materials" refers only to the original materials owned by
+[COPYRIGHT HOLDER] and distributed under this License.
 
 "Third-Party Components" refers to software, model weights,
-libraries, datasets and other materials that are not owned by
-the Licensor.
+libraries and other materials owned by third parties.
 
 2. GRANT OF RIGHTS
 
-Subject to the terms of this License, the Licensor grants you a
-worldwide, non-exclusive, royalty-free license to:
-
-- Use the Materials for personal, educational and research purposes.
-- Copy and redistribute the Materials.
-- Modify the Materials and create derivative works.
-- Share modifications, provided that this License is retained.
+Subject to the terms of this License, permission is hereby granted
+to use, copy, modify and redistribute the Materials for personal,
+educational and commercial purposes.
 
 3. CONDITIONS
 
-Any redistribution of the Materials or derivative works must:
+Any redistribution of the Materials must:
 
-- Include this License.
-- Preserve existing copyright and attribution notices.
-- Clearly identify modifications made to the original Materials.
-- Credit the Hades project and SEK OpenCODE.
-- Avoid implying official endorsement by SEK OpenCODE.
+- Include a copy of this License.
+- Retain applicable copyright notices.
+- Clearly identify significant modifications.
+- Give appropriate attribution to the Hades project and SEK OpenCODE.
+- Avoid implying endorsement or official affiliation without
+  prior written authorization.
 
 4. THIRD-PARTY COMPONENTS
 
 This License does not apply to Third-Party Components.
 
-In particular, Hades versions based on Meta Llama 3.2 remain
-subject to the applicable Meta Llama 3.2 Community License
-Agreement.
+Third-Party Components remain subject to their respective licenses
+and terms.
 
-Nothing in this License grants ownership of or additional rights
-to Meta's model weights, trademarks or other intellectual property.
+In particular, Meta Llama 3.2 model weights and related materials
+are governed by the Llama 3.2 Community License Agreement.
 
-Users and distributors must comply with the applicable third-party
-licenses and attribution requirements.
+5. TRADEMARKS
 
-5. TRADEMARKS AND BRANDING
-
-This License does not grant permission to use the Hades or
-SEK OpenCODE names, logos or visual identity in a way that
-suggests official affiliation, endorsement or authorization.
-
-Separate written permission is required for such use.
+This License does not grant permission to use the Hades, SEK,
+SEK OpenCODE or related logos and trademarks in a manner that
+suggests official endorsement or affiliation.
 
 6. DISCLAIMER OF WARRANTY
 
@@ -69,22 +55,15 @@ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF
 MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
 NON-INFRINGEMENT.
 
-THE LICENSOR SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES OR
-OTHER LIABILITY ARISING FROM THE USE OF THE MATERIALS, TO THE
-EXTENT PERMITTED BY APPLICABLE LAW.
+7. LIMITATION OF LIABILITY
 
-7. TERMINATION
+IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE
+OF THE MATERIALS.
 
-Your rights under this License terminate automatically if you
-fail to comply with its terms.
+8. TERMINATION
 
-Upon termination, you must cease exercising the rights granted
-under this License.
-
-8. GOVERNING LAW
-
-This License shall be interpreted in accordance with applicable
-law. Nothing in this License excludes rights or protections that
-cannot legally be waived.
+Any violation of the conditions of this License automatically
+terminates the permissions granted herein.
 
 END OF LICENSE
